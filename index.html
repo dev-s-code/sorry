@@ -10,6 +10,7 @@
             background-color: #fff0f5;
             padding: 15px;
             color: #d9534f;
+            text-align: center;
         }
         .container {
             max-width: 600px;
@@ -19,30 +20,31 @@
             border-radius: 12px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.1);
         }
-        h2 { text-align: center; color: #ff4d4d; }
+        h2 { color: #ff4d4d; }
         .message-box {
-            line-height: 1.8;
+            line-height: 2;
             font-size: 16px;
             word-wrap: break-word;
+            max-height: 80vh;
+            overflow-y: auto;
+            text-align: left;
+            padding: 10px;
         }
-        .item { margin-right: 8px; display: inline-block; }
+        .item { display: block; margin-bottom: 5px; }
     </style>
 </head>
 <body>
     <div class="container">
         <h2>Sorry Ma Ma 🙏</h2>
-        <div class="message-box" id="output"></div>
+        <div class="message-box">
+            <!-- ဒီအောက်မှာ sorry ma ma ၁၀၀၀ ကို HTML နဲ့ တန်းရေးထားတာပါ -->
+            <script>
+                let content = '';
+                for (let i = 1; i <= 1000; i++) {
+                    document.write(<span class="item">${i}. sorry ma ma</span>);
+                }
+            </script>
+        </div>
     </div>
-
-    <script>
-        window.onload = function() {
-            const output = document.getElementById('output');
-            let content = '';
-            for (let i = 1; i <= 1000; i++) {
-                content += <span class="item">${i}. sorry ma ma</span> ;
-            }
-            output.innerHTML = content;
-        };
-    </script>
 </body>
 </html>
