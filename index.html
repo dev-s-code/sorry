@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorry Ma Ma</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff0f5;
+            padding: 15px;
+            color: #d9534f;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h2 { text-align: center; color: #ff4d4d; }
+        .message-box {
+            line-height: 1.8;
+            font-size: 16px;
+            word-wrap: break-word;
+        }
+        .item { margin-right: 8px; display: inline-block; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Sorry Ma Ma 🙏</h2>
+        <div class="message-box" id="output"></div>
+    </div>
+
+    <script>
+        window.onload = function() {
+            const output = document.getElementById('output');
+            let content = '';
+            for (let i = 1; i <= 1000; i++) {
+                content += <span class="item">${i}. sorry ma ma</span> ;
+            }
+            output.innerHTML = content;
+        };
+    </script>
+</body>
+</html>
